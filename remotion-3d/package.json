@@ -1,0 +1,31 @@
+{
+  "name": "philips-ct-tube-3d",
+  "version": "1.0.0",
+  "description": "Philips Nano CT Tube — 3D engineering education video built with Remotion + React Three Fiber",
+  "scripts": {
+    "studio": "npx remotion studio",
+    "render": "npx remotion render src/index.ts PhilipsCTTube3D out/philips_ct_tube_3d.mp4",
+    "render:preview": "npx remotion render src/index.ts PhilipsCTTube3D out/preview.mp4 --scale=0.5",
+    "render:scene": "npx remotion render src/index.ts",
+    "build": "npx remotion bundle src/index.ts",
+    "upgrade": "npx remotion upgrade"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.105.0",
+    "@react-three/fiber": "^8.15.0",
+    "@remotion/cli": "4.0.425",
+    "@remotion/paths": "4.0.425",
+    "@remotion/shapes": "4.0.425",
+    "@remotion/three": "4.0.425",
+    "@remotion/transitions": "4.0.425",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "4.0.425",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/three": "^0.160.0",
+    "typescript": "^5.0.0"
+  }
+}

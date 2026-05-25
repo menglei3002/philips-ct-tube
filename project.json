@@ -1,0 +1,28 @@
+{
+  "name": "philips-nano-ct-tube",
+  "title": "飞利浦纳米CT球管 — 工程深度讲解",
+  "created": "2026-05-24",
+  "phase": "audio",
+  "description": "面向设备科/维修工程师的飞利浦MRC/iMRC球管技术科普视频，深度解析液态金属轴承、原厂vs替代管对比、维护实战",
+  "scenes": [
+    { "id": "01-title",    "label": "片头钩子",     "targetDuration": 30 },
+    { "id": "02-anatomy",  "label": "球管结构密码", "targetDuration": 90 },
+    { "id": "03-lmb",      "label": "液态金属轴承", "targetDuration": 120 },
+    { "id": "04-imrc",     "label": "iMRC升级解析", "targetDuration": 90 },
+    { "id": "05-compare",  "label": "原厂vs替代管", "targetDuration": 90 },
+    { "id": "06-maintain", "label": "故障预警实战", "targetDuration": 60 },
+    { "id": "07-tfl",      "label": "Tube for Life", "targetDuration": 60 },
+    { "id": "08-outro",    "label": "总结收尾",     "targetDuration": 30 }
+  ],
+  "audio": {
+    "provider": "qwen3",
+    "speaker": "Ryan",
+    "tone": "professional",
+    "language": "zh"
+  },
+  "export": {
+    "target": "jianying",
+    "fps": 30,
+    "resolution": "1920x1080"
+  }
+}
